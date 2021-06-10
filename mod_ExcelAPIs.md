@@ -1,3 +1,5 @@
+Download this module [here](https://github.com/ViperSRT3g/General-VBA/blob/main/mod_ExcelAPIs.bas)!
+
 This module contains many useful functions for interacting with Excel. Below are brief descriptions of what each function does, and how I personally use them.
 
 **ActiveRow**() As Long
